@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "DM Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+    background: radial-gradient(rgb(248, 247, 247), rgb(124, 146, 85));
+    max-width: 90rem;
+    height: auto;
+    margin: 0 auto;
+    padding: 1.25rem;
+}
+
+body.dark {
+    background: radial-gradient(rgb(33, 33, 33), rgb(191, 188, 188));
+    color: whitesmoke;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+}
+
+section h1 {
+    margin-bottom: 0.625rem;
+    font-size: 3.125rem;
+}
+
+.button button {
+    margin-bottom: 1.25rem;
+    margin-top: 0.3125rem;
+    width: 3.125rem;
+    height: 3.125rem;
+    border-radius: 50%;
+    border: none;
+    color: rgb(220, 42, 220);
+    background: black;
+    cursor: pointer;
+}
+
+body.dark button {
+    background: white;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.3125rem;
+}
+
+.header p,
+.header label {
+    font-size: 0.875rem;
+}
+
+.header img {
+    width: 0.875rem;
+    height: 0.875rem;
+}
+
+.inputdates {
+    display: flex;
+    column-gap: 1.875rem;
+}
+
+.labels {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.labels input {
+    height: 3.75rem;
+    margin-bottom: 3.125rem;
+    padding-left: 0.625rem;
+    border: none;
+    border-radius: 0.625rem;
+    font-family: "DM Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.areyou {
+    display: block;
+}
+
+.really {
+    color: grey;
+}
+
+.exact {
+    margin-bottom: 1.875rem;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    padding: 1.25rem;
+    box-shadow: 0 0 0.125rem whitesmoke;
+    border-radius: 0.625rem;
+    background: radial-gradient(rgb(219, 214, 214), rgb(225, 234, 210));
+}
+
+body.dark .main {
+    background: radial-gradient(rgb(219, 214, 214), rgb(13, 13, 12));
+}
+
+.main p {
+    font-size: 3.125rem;
+}
+
+.main .titlemain {
+    font-size: 0.875rem;
+}
+
+.main p span {
+    color: rgb(4, 174, 4);
+}
+
+body.dark .main p span {
+    color: rgb(6, 237, 237);
+}
+
+.button {
+    display: flex;
+    align-items: center;
+}
+
+.line {
+    flex: 1;
+    height: 0.0625rem;
+    background: black;
+    margin-right: 0.9375rem;
+}
+
+@media (max-width: 48rem) {
+    section h1 {
+        font-size: 2.5rem;
+    }
+
+    .main p {
+        font-size: 2.25rem;
+    }
+}
+
+@media (max-width: 30rem) {
+    body {
+        padding: 0.9375rem;
+    }
+
+    section h1 {
+        font-size: 2rem;
+    }
+
+    .inputdates {
+        flex-direction: column;
+        row-gap: 0;
+    }
+
+    .labels input {
+        margin-bottom: 1.5rem;
+    }
+
+    .main p {
+        font-size: 1.75rem;
+    }
+}
